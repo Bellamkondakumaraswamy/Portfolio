@@ -53,7 +53,7 @@ function App() {
       </main>
 
       <footer className="relative z-10 py-6 border-t border-zinc-800 text-center text-zinc-400">
-        <p>Copyright © {new Date().getFullYear()} Faris Edrik Prayoga. All Rights Reserved.</p>
+        <p>Copyright © {new Date().getFullYear()} Kumaraswamy Bellamkonda. All Rights Reserved.</p>
       </footer>
     </div>
   );
